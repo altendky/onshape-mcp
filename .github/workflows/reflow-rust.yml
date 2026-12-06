@@ -184,7 +184,7 @@ jobs:
 
       - name: Upload test results to Mergify CI Insights
         if: (success() || failure()) && env.MERGIFY_TOKEN_AVAILABLE == 'true'
-        uses: mergifyio/gha-mergify-ci@5625774daa1b173b8ce7786a54681ba713997df4 # v31
+        uses: mergifyio/gha-mergify-ci@d022c630d9c2a6d5cc7ffae96459461a7206965f # v36
         with:
           token: ${{ secrets.MERGIFY_TOKEN }}
           report_path: target/nextest/ci/junit.xml
