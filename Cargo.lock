@@ -1444,9 +1444,9 @@ dependencies = [
 
 [[package]]
 name = "openapi-mcp-core"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7270345e4cb58d1797e50104817079c9f0f6e67089b74bf81787579f040d74ed"
+checksum = "726ac2597604042e74f85e70dc74ba06cce2e7902bb955e01da9007e78bbebdc"
 dependencies = [
  "base64 0.23.1",
  "http",
@@ -1459,9 +1459,9 @@ dependencies = [
 
 [[package]]
 name = "openapi-mcp-io"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cfcffeb16d297bc40940661982644a3b736d0bf08171e3f43e59201cafe55cad"
+checksum = "d9a42ac31e3252322cf730cb5d5e9e9d87a3af2734a62d127b666b1bef606910"
 dependencies = [
  "http",
  "openapi-mcp-core",
@@ -1476,9 +1476,9 @@ dependencies = [
 
 [[package]]
 name = "openapi-mcp-spec"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2d295aafdf2bad81f0b0ccc71825cbe57ecfeead8b98c57f99d99a13a044e302"
+checksum = "a5223f31103e8186e5f2dd9114da33da675a5c91ae145f9618574f35b4add7b3"
 dependencies = [
  "base64 0.23.1",
  "http",
