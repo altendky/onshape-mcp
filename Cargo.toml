@@ -5,7 +5,7 @@ resolver = "2"
 [workspace.package]
 version = "0.5.4-dev.0"
 edition = "2024"
-rust-version = "1.89"
+rust-version = "1.91"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/altendky/onshape-mcp"
 
@@ -28,7 +28,7 @@ clap = { version = "4", features = ["derive"] }
 dirs = "7"
 figment = { version = "0.10", features = ["toml", "env"] }
 http = "1"
-notify = "8"
+notify = "9"
 oauth2 = { version = "5", default-features = false }
 oauth2-reqwest = "0.1.0-alpha.3"
 open = "5"

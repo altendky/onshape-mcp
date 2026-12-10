@@ -46,8 +46,7 @@ RUN touch crates/*/src/*.rs crates/*/src/**/*.rs 2>/dev/null; \
     cargo build --release --package onshape-mcp
 
 # Stage 2: Minimal runtime image
-# Must match the builder's Debian version (rust:1.89-slim is based on trixie)
-# to avoid glibc version mismatches.
+# Match the builder's Debian release to avoid glibc version mismatches.
 FROM debian:trixie-slim
 
 # Install CA certificates (HTTPS) and curl (HEALTHCHECK)

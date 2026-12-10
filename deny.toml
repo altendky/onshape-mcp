@@ -27,6 +27,7 @@ allow = [
     "ISC",
     "CDLA-Permissive-2.0",
     "CC0-1.0",
+    "BSL-1.0",
     # Pre-approved but not currently used:
     # "Apache-2.0 WITH LLVM-exception",
     # "BSD-2-Clause",

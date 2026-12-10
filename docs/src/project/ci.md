@@ -346,7 +346,7 @@ axes:
   rust:
     - name: MSRV
       matrix: msrv
-      version: "1.89"
+      version: "1.91"
       emoji: ⏬
     - name: stable
       matrix: stable
@@ -416,7 +416,7 @@ published-package installation tests run on the three Linux/Windows platforms.
 
 | Toolchain | Required | Notes |
 | ----------- | ---------- | ------- |
-| MSRV (1.89) | Yes | From `rust-toolchain.toml` |
+| MSRV (1.91) | Yes | Matches `workspace.package.rust-version` in `Cargo.toml` |
 | Latest stable | Yes | Primary development target |
 | Beta | Disabled | Set `enabled: true` in the library to restore advisory checks |
 
