@@ -23,7 +23,7 @@ jobs:
         id: resolve
         uses: ./.github/actions/resolve-rust-versions
         with:
-          msrv: "1.89"
+          msrv: "1.91"
           include-beta: ${{ contains(fromJSON(needs.library.outputs.matrix).axes.rust.*.matrix, 'beta') }}
 
   # Lint job runs separately (doesn't need build/test split)

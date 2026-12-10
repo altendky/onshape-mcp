@@ -30,7 +30,7 @@ axes:
   rust:
     - name: MSRV
       matrix: msrv
-      version: "1.89"
+      version: "1.91"
       emoji: ⏬
     - name: stable
       matrix: stable
