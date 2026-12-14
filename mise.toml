@@ -11,13 +11,15 @@ locked = true
 node = "24.21.0"
 python = "3.14.11"
 "pipx:pre-commit" = "4.7.0"
-# Non-core tools: use explicit backend prefix (aqua:/github:) for Renovate compatibility
+# Non-core tools: use an explicit backend prefix for Renovate compatibility.
 "aqua:taiki-e/cargo-llvm-cov" = "0.9.4"
-"aqua:EmbarkStudios/cargo-deny" = "0.20.2"
 "github:nextest-rs/nextest" = { version = "0.9.152", version_prefix = "cargo-nextest-" }
 # Provides cargo-binstall so the cargo backend can download pre-built binaries
 # instead of compiling from source.
 cargo-binstall = "latest"
+# cargo-deny stopped publishing Intel macOS binaries after 0.20.2. Use
+# cargo-binstall where a binary is available and build from source otherwise.
+"cargo:cargo-deny" = { version = "0.22.3", locked = true }
 # lychee uses the cargo backend with binstall support so that pre-built binaries
 # are downloaded where available (Linux, Windows x64, macOS ARM64), and source
 # compilation is used as a fallback on platforms without pre-built binaries
