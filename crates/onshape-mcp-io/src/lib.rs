@@ -1837,8 +1837,7 @@ pub async fn run(
     // live token detection. Dropping the JoinHandle does not abort the task.
     let _watcher_handle = watcher_handle;
 
-    let service = server.serve(stdio()).await?;
-    service.waiting().await?;
+    server.serve(stdio()).await?.waiting().await?;
 
     Ok(())
 }
