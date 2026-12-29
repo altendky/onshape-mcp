@@ -1282,9 +1282,9 @@ dependencies = [
 
 [[package]]
 name = "oauth2-reqwest"
-version = "0.1.0-alpha.3"
+version = "0.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "234fb5c965bbce983ee5de636a7a51d6a3223da8067ea02f9ab2d2d78ac08be2"
+checksum = "113c2cf23af2548d971d72999d4fa77d3247cbe41eb70e172e754f8c13f80bf1"
 dependencies = [
  "oauth2",
  "reqwest",
