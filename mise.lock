@@ -146,7 +146,7 @@ backend = "cargo:cargo-deny"
 locked = "true"
 
 [[tools."cargo:lychee"]]
-version = "0.24.2"
+version = "0.25.0"
 backend = "cargo:lychee"
 
 [[tools."cargo:mdbook"]]
